@@ -1,0 +1,9 @@
+{
+  "name": "PÉNTEK AI",
+  "short_name": "PÉNTEK",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#0b1220",
+  "description": "Személyi AI-asszisztens prototípus"
+}

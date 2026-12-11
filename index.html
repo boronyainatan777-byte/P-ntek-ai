@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b1220">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+  <title>PÉNTEK AI</title>
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div class="brand"><div class="orb"></div><div><h1>PÉNTEK</h1><p>Személyi AI-asszisztens</p></div></div>
+      <span class="status"><i></i> FELÜLET AKTÍV</span>
+    </header>
+    <section class="hero">
+      <div class="core"><div class="core-inner">P</div></div>
+      <h2>Jó napot!</h2>
+      <p class="muted">Itt vagyok. Miben segíthetek?</p>
+    </section>
+    <section class="quick">
+      <button data-prompt="Foglald össze a mai teendőimet." class="tile"><b>▦</b><span>Mai teendők</span></button>
+      <button data-prompt="Segíts megírni egy üzenetet." class="tile"><b>✉</b><span>Üzenetírás</span></button>
+      <button data-prompt="Segíts megtervezni a napomat." class="tile"><b>◷</b><span>Tervezés</span></button>
+    </section>
+    <section class="chat">
+      <div class="chat-head"><strong>Beszélgetés</strong><small>Az AI-kapcsolat még nincs beállítva</small></div>
+      <div id="messages" class="messages">
+        <div class="bubble assistant">A Péntek alkalmazás alapfelülete elkészült. A valódi AI-válaszokhoz biztonságos háttérszolgáltatást kell csatlakoztatnunk.</div>
+      </div>
+      <form id="chatForm">
+        <input id="prompt" autocomplete="off" placeholder="Írd ide, mit intézzek..." aria-label="Üzenet">
+        <button type="submit" aria-label="Küldés">➤</button>
+      </form>
+    </section>
+    <footer>Első prototípus · A telefonod engedélyeit te szabályozod.</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
