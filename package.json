@@ -1,0 +1,13 @@
+
+{
+  "name": "pentek-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pentek AI web app and secure API backend",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js"
+  }
+}
